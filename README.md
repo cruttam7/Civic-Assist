@@ -50,7 +50,7 @@ Run it yourself with `python eval/run.py`.
 - **The search.** Version 1 guessed a life event from loosely similar letters, and that guess beat everything else.
   Version 2 ranks every service directly and needs a minimum score to answer.
 - **Out-of-date advice.** Version 1 listed Dad and Partner Pay, which has closed. Parental Leave Pay replaced it.
-- **Postcodes.** Any 3 or 4 digit number used to count, so "since 2024" moved you to New South Wales.
+- **Postcodes.** Any 3 or 4 digit number used to be saved as your postcode, even a year or a dollar amount.
 - **Size.** The old repository included 10,000 files of installed packages. Now it is about 20 files.
 
 ## How it works
