@@ -1,7 +1,7 @@
 {
 "name": "CivicAssist",
 "image": "mcr.microsoft.com/devcontainers/python:3.11",
-"postCreateCommand": "pip install -r requirements_v2.txt",
+"postCreateCommand": "pip install -e .[app,dev]",
 "customizations": {
 "vscode": {
 "settings": {

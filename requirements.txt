@@ -1,9 +1,0 @@
-streamlit
-pandas
-requests
-pydub
-soundfile
-faster-whisper
-streamlit-mic-recorder
-rapidfuzz
-rank-bm25

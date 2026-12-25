@@ -1,0 +1,57 @@
+set,question,expected
+dev,I lost my job last week,jobseeker_payment
+dev,got made redundant what can i get,jobseeker_payment
+dev,centerlink payment for unemployed,jobseeker_payment
+dev,I can't afford my rent,commonwealth_rent_assistance
+dev,rent help,commonwealth_rent_assistance
+dev,how do I get a medicare card,medicare
+dev,bulk billing doctor,medicare
+dev,im pregnant and need time off work,paid_parental_leave
+dev,does my partner get leave when the baby comes,paid_parental_leave
+dev,help paying for daycare,child_care_subsidy
+dev,childcare fees are too expensive,child_care_subsidy
+dev,money for raising three kids,family_tax_benefit
+dev,i look after my mum full time and cant work,carer_payment|carer_allowance
+dev,extra money for carers,carer_allowance|carer_payment
+dev,I have a permanent disability and can't work,disability_support_pension
+dev,dsp,disability_support_pension
+dev,I am 67 and want to retire,age_pension
+dev,old age pension,age_pension
+dev,dad needs help at home with showering,my_aged_care_assessment
+dev,how do I get nan into a nursing home,my_aged_care_assessment
+dev,my medicines cost too much,pharmaceutical_benefits_scheme
+dev,cheaper prescriptions,pharmaceutical_benefits_scheme
+dev,help with power bills in south australia,sa_cost_of_living_concession
+dev,concession for household bills SA,sa_cost_of_living_concession
+dev,best pizza near me,
+dev,who won the footy,
+dev,fix my laptop,
+dev,what is the weather tomorrow,
+holdout,my boss let me go and I have no income,jobseeker_payment
+holdout,looking for work and need money,jobseeker_payment
+holdout,job seeker paymnet,jobseeker_payment
+holdout,landlord put the rent up and I'm struggling,commonwealth_rent_assistance
+holdout,rent asistance,commonwealth_rent_assistance
+holdout,I need to see a doctor but have no money,medicare
+holdout,sign up for medicare as a new resident,medicare
+holdout,having a baby in march,paid_parental_leave
+holdout,parental leave pay for dads,paid_parental_leave
+holdout,subsidy for kindy and long day care,child_care_subsidy
+holdout,who helps pay for before and after school care,child_care_subsidy
+holdout,payment for families with children,family_tax_benefit
+holdout,I care for my husband who has dementia,carer_payment|carer_allowance
+holdout,carer alowance,carer_allowance
+holdout,I was injured and will never work again,disability_support_pension
+holdout,disability pension,disability_support_pension
+holdout,when can I get the pension,age_pension
+holdout,retiring next year what support is there,age_pension
+holdout,my grandmother can't live alone anymore,my_aged_care_assessment
+holdout,assessment for home care,my_aged_care_assessment
+holdout,PBS,pharmaceutical_benefits_scheme
+holdout,discount on tablets from the chemist,pharmaceutical_benefits_scheme
+holdout,cost of living payment adelaide,sa_cost_of_living_concession
+holdout,help with my electricity and water bills,sa_cost_of_living_concession
+holdout,write me a poem,
+holdout,cheap flights to bali,
+holdout,how do I cook rice,
+holdout,movie times tonight,
