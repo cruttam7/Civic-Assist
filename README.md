@@ -85,5 +85,5 @@ pytest && ruff check . && mypy
 
 ## About
 
-A project by [Uttam Dhakal](https://github.com/cruttam7). Version 2 was written with Claude, an AI assistant.
+A project by [Uttam Dhakal](https://github.com/cruttam7).
 Not connected with the Australian Government. [MIT licence](LICENSE)
